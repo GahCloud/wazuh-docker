@@ -1,0 +1,25 @@
+# Environment and secrets
+.env
+.env.local
+*.pem
+*.key
+*.crt
+!configs/certs/.gitkeep
+
+# Generated certificates (keep directory, ignore contents)
+configs/certs/*
+!configs/certs/.gitkeep
+!configs/certs/README.md
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.idea/
+.vscode/
+*.log
+
+# Docker / runtime leftovers
+data/
+volumes/
